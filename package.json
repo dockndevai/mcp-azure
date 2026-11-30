@@ -1,7 +1,7 @@
 {
   "name": "@dockndevai/mcp-azure",
   "mcpName": "io.github.dockndevai/mcp-azure",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Model Context Protocol server for Azure (Resource Manager) — inventory, tags, VM power, and lifecycle with governance controls (access modes, subscription/resource-group scoping, protected groups, location allowlist, delete gating, confirmation, dry-run, audit).",
   "type": "module",
   "license": "MIT",
@@ -48,9 +48,9 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.5.0",
+    "@types/node": "^26.6.11",
     "tsx": "^4.23.13",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
